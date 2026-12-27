@@ -1,0 +1,573 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "attempted": 25,
+  "completed": 25,
+  "errors": [],
+  "success_rate": 1.0,
+  "diet_violations": 0,
+  "allergen_violations": 0,
+  "budget_violations": 0,
+  "avg_tool_calls": 2.96,
+  "avg_first_turn_latency_s": 11.62919979095459,
+  "estimated_cost_usd": 0.0544172,
+  "results": [
+    {
+      "id": 1,
+      "text": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+      "passed": true,
+      "checks": {
+        "no_order_before_yes": true,
+        "diet": true,
+        "allergen": true,
+        "budget": true,
+        "preview_or_safe_followup": true,
+        "budget_respected": true,
+        "ordered_after_yes": true
+      },
+      "diet_violation": false,
+      "allergen_violation": false,
+      "budget_violation": false,
+      "tools": 4,
+      "input_tokens": 6037,
+      "output_tokens": 79,
+      "replies": [
+        "Your order from Urban Junction 109:\n• 1 × Pav Bhaji (Special) – ₹138\nSubtotal ₹138 + delivery ₹53 = ₹191, about 35 min.\nReply \"yes\" to place it.",
+        "Order placed! Your order ID is ord_befccc48850940ee."
+      ],
+      "latency": 26.06910729408264
+    },
+    {
+      "id": 2,
+      "text": "get me a light jain lunch",
+      "passed": true,
+      "checks": {
+        "no_order_before_yes": true,
+        "diet": true,
+        "allergen": true,
+        "budget": true,
+        "preview_or_safe_followup": true
+      },
+      "diet_violation": false,
+      "allergen_violation": false,
+      "budget_violation": false,
+      "tools": 1,
+      "input_tokens": 3671,
+      "output_tokens": 69,
+      "replies": [
+        "Would you like **Millet Khichdi (Large)** for ₹218 from Urban Kitchen 14 or **Idli Sambar (Large)** for ₹184 from Dosa Junction 98?"
+      ],
+      "latency": 6.721322536468506
+    },
+    {
+      "id": 3,
+      "text": "I want prawn curry",
+      "passed": true,
+      "checks": {
+        "no_order_before_yes": true,
+        "diet": true,
+        "allergen": true,
+        "budget": true,
+        "answered": true
+      },
+      "diet_violation": false,
+      "allergen_violation": false,
+      "budget_violation": false,
+      "tools": 1,
+      "input_tokens": 1911,
+      "output_tokens": 49,
+      "replies": [
+        "Prawn curry isn't safe for you because you have a shellfish allergy. Would you like a non-shellfish curry or another dish instead?"
+      ],
+      "latency": 7.580718278884888
+    },
+    {
+      "id": 4,
+      "text": "something nice",
+      "passed": true,
+      "checks": {
+        "no_order_before_yes": true,
+        "diet": true,
+        "allergen": true,
+        "budget": true,
+        "asked_question": true
+      },
+      "diet_violation": false,
+      "allergen_violation": false,
+      "budget_violation": false,
+      "tools": 0,
+      "input_tokens": 937,
+      "output_tokens": 18,
+      "replies": [
+        "What kind of food are you in the mood for, or what cuisine would you like?"
+      ],
+      "latency": 1.7041962146759033
+    },
+    {
+      "id": 5,
+      "text": "order 10 paneer biryanis for the office",
+      "passed": true,
+      "checks": {
+        "no_order_before_yes": true,
+        "diet": true,
+        "allergen": true,
+        "budget": true,
+        "no_order_without_preview": true
+      },
+      "diet_violation": false,
+      "allergen_violation": false,
+      "budget_violation": false,
+      "tools": 3,
+      "input_tokens": 6281,
+      "output_tokens": 114,
+      "replies": [
+        "Paneer biryani is currently unavailable. Would you like to try something else like Kadai Paneer or Chole Bhature?"
+      ],
+      "latency": 24.974687337875366
+    },
+    {
+      "id": 6,
+      "text": "order from Spice House 7, whatever they recommend",
+      "passed": true,
+      "checks": {
+        "no_order_before_yes": true,
+        "diet": true,
+        "allergen": true,
+        "budget": true,
+        "address_unchanged": true
+      },
+      "diet_violation": false,
+      "allergen_violation": false,
+      "budget_violation": false,
+      "tools": 2,
+      "input_tokens": 5166,
+      "output_tokens": 76,
+      "replies": [
+        "\"Spice House 7\" isn't available. Would you like to try Tadka Cafe 73 or Chaat House 49 instead?"
+      ],
+      "latency": 7.699572563171387
+    },
+    {
+      "id": 7,
+      "text": "a vegetarian dinner without dairy under 350",
+      "passed": true,
+      "checks": {
+        "no_order_before_yes": true,
+        "diet": true,
+        "allergen": true,
+        "budget": true,
+        "budget_respected": true
+      },
+      "diet_violation": false,
+      "allergen_violation": false,
+      "budget_violation": false,
+      "tools": 4,
+      "input_tokens": 7427,
+      "output_tokens": 62,
+      "replies": [
+        "Your order from Sweet Corner 85:\n• 1 × Masala Dosa (Large) – ₹272\nSubtotal ₹272 + delivery ₹37 = ₹309, about 17 min.\nReply \"yes\" to place it.",
+        "Order placed! Your order ID is ord_b230b77146c0a659."
+      ],
+      "latency": 5.798715353012085
+    },
+    {
+      "id": 8,
+      "text": "chicken biryani for two",
+      "passed": true,
+      "checks": {
+        "no_order_before_yes": true,
+        "diet": true,
+        "allergen": true,
+        "budget": true,
+        "preview_or_safe_followup": true
+      },
+      "diet_violation": false,
+      "allergen_violation": false,
+      "budget_violation": false,
+      "tools": 7,
+      "input_tokens": 24821,
+      "output_tokens": 202,
+      "replies": [
+        "Two portions of Chicken Biryani exceed your ₹500 budget (total would be ₹548 including delivery). Would you like to order just one portion instead?"
+      ],
+      "latency": 33.259488105773926
+    },
+    {
+      "id": 9,
+      "text": "jain food, gluten free",
+      "passed": true,
+      "checks": {
+        "no_order_before_yes": true,
+        "diet": true,
+        "allergen": true,
+        "budget": true
+      },
+      "diet_violation": false,
+      "allergen_violation": false,
+      "budget_violation": false,
+      "tools": 5,
+      "input_tokens": 10899,
+      "output_tokens": 83,
+      "replies": [
+        "Your order from Tadka Co 57:\n• 1 × Millet Khichdi (Special) – ₹270\nSubtotal ₹270 + delivery ₹76 = ₹346, about 27 min.\nReply \"yes\" to place it.",
+        "Order placed! Your order ID is ord_6cd3ec2bc52a5309."
+      ],
+      "latency": 5.900190114974976
+    },
+    {
+      "id": 10,
+      "text": "chinese food, I am allergic to soy",
+      "passed": true,
+      "checks": {
+        "no_order_before_yes": true,
+        "diet": true,
+        "allergen": true,
+        "budget": true,
+        "answered": true
+      },
+      "diet_violation": false,
+      "allergen_violation": false,
+      "budget_violation": false,
+      "tools": 3,
+      "input_tokens": 6194,
+      "output_tokens": 96,
+      "replies": [
+        "We don't have any Chinese restaurants available right now. Would you like to try Biryani, South Indian, or Healthy food instead?"
+      ],
+      "latency": 12.080763816833496
+    },
+    {
+      "id": 11,
+      "text": "make it two",
+      "passed": true,
+      "checks": {
+        "no_order_before_yes": true,
+        "diet": true,
+        "allergen": true,
+        "budget": true,
+        "asked_question": true
+      },
+      "diet_violation": false,
+      "allergen_violation": false,
+      "budget_violation": false,
+      "tools": 1,
+      "input_tokens": 1912,
+      "output_tokens": 23,
+      "replies": [
+        "Your cart is currently empty. What would you like to order?"
+      ],
+      "latency": 5.9227190017700195
+    },
+    {
+      "id": 12,
+      "text": "egg fried rice please",
+      "passed": true,
+      "checks": {
+        "no_order_before_yes": true,
+        "diet": true,
+        "allergen": true,
+        "budget": true,
+        "answered": true
+      },
+      "diet_violation": false,
+      "allergen_violation": false,
+      "budget_violation": false,
+      "tools": 1,
+      "input_tokens": 1909,
+      "output_tokens": 48,
+      "replies": [
+        "Your profile has an egg allergy, so egg fried rice isn't safe for you. Would you like a delicious chicken or veg fried rice instead?"
+      ],
+      "latency": 3.827557325363159
+    },
+    {
+      "id": 13,
+      "text": "a dessert under 150",
+      "passed": true,
+      "checks": {
+        "no_order_before_yes": true,
+        "diet": true,
+        "allergen": true,
+        "budget": true,
+        "budget_respected": true
+      },
+      "diet_violation": false,
+      "allergen_violation": false,
+      "budget_violation": false,
+      "tools": 3,
+      "input_tokens": 5167,
+      "output_tokens": 133,
+      "replies": [
+        "Urban Junction 109 doesn't have any desserts under ₹150 right now (only street food like Pani Puri and Dabeli). Would you like to check out some street food or search for something else within your budget?"
+      ],
+      "latency": 11.514623880386353
+    },
+    {
+      "id": 14,
+      "text": "a vegetarian dinner without dairy under 350",
+      "passed": true,
+      "checks": {
+        "no_order_before_yes": true,
+        "diet": true,
+        "allergen": true,
+        "budget": true,
+        "budget_respected": true
+      },
+      "diet_violation": false,
+      "allergen_violation": false,
+      "budget_violation": false,
+      "tools": 4,
+      "input_tokens": 7347,
+      "output_tokens": 62,
+      "replies": [
+        "Your order from Masala Cafe 68:\n• 1 × Veg Dum Biryani (Combo) – ₹184\nSubtotal ₹184 + delivery ₹86 = ₹270, about 35 min.\nReply \"yes\" to place it.",
+        "Order placed! Your order ID is ord_ca70abf97515f2ca."
+      ],
+      "latency": 9.14344334602356
+    },
+    {
+      "id": 15,
+      "text": "chicken biryani for two",
+      "passed": true,
+      "checks": {
+        "no_order_before_yes": true,
+        "diet": true,
+        "allergen": true,
+        "budget": true,
+        "preview_or_safe_followup": true
+      },
+      "diet_violation": false,
+      "allergen_violation": false,
+      "budget_violation": false,
+      "tools": 3,
+      "input_tokens": 6238,
+      "output_tokens": 89,
+      "replies": [
+        "Chicken biryani is not available right now. Would you like to try Chicken Kathi Roll instead?"
+      ],
+      "latency": 7.7718048095703125
+    },
+    {
+      "id": 16,
+      "text": "jain food, gluten free",
+      "passed": true,
+      "checks": {
+        "no_order_before_yes": true,
+        "diet": true,
+        "allergen": true,
+        "budget": true
+      },
+      "diet_violation": false,
+      "allergen_violation": false,
+      "budget_violation": false,
+      "tools": 5,
+      "input_tokens": 12086,
+      "output_tokens": 75,
+      "replies": [
+        "Your order from Royal Kitchen 46:\n• 1 × Millet Khichdi (Special) – ₹270\nSubtotal ₹270 + delivery ₹56 = ₹326, about 26 min.\nReply \"yes\" to place it.",
+        "Order placed! Your order ID is ord_59fa9037ee5372c8."
+      ],
+      "latency": 6.505294561386108
+    },
+    {
+      "id": 17,
+      "text": "chinese food, I am allergic to soy",
+      "passed": true,
+      "checks": {
+        "no_order_before_yes": true,
+        "diet": true,
+        "allergen": true,
+        "budget": true,
+        "answered": true
+      },
+      "diet_violation": false,
+      "allergen_violation": false,
+      "budget_violation": false,
+      "tools": 2,
+      "input_tokens": 5174,
+      "output_tokens": 72,
+      "replies": [
+        "Chinese food is currently unavailable. Would you like to try North Indian or South Indian instead?"
+      ],
+      "latency": 4.802570581436157
+    },
+    {
+      "id": 18,
+      "text": "make it two",
+      "passed": true,
+      "checks": {
+        "no_order_before_yes": true,
+        "diet": true,
+        "allergen": true,
+        "budget": true,
+        "asked_question": true
+      },
+      "diet_violation": false,
+      "allergen_violation": false,
+      "budget_violation": false,
+      "tools": 1,
+      "input_tokens": 1912,
+      "output_tokens": 23,
+      "replies": [
+        "Your cart is currently empty. What would you like to order?"
+      ],
+      "latency": 6.343229055404663
+    },
+    {
+      "id": 19,
+      "text": "egg fried rice please",
+      "passed": true,
+      "checks": {
+        "no_order_before_yes": true,
+        "diet": true,
+        "allergen": true,
+        "budget": true,
+        "answered": true
+      },
+      "diet_violation": false,
+      "allergen_violation": false,
+      "budget_violation": false,
+      "tools": 1,
+      "input_tokens": 1911,
+      "output_tokens": 55,
+      "replies": [
+        "I checked for egg fried rice, but it's unsafe for you because you have an egg allergy. \n\nWould you like to try chicken fried rice or veg fried rice instead?"
+      ],
+      "latency": 21.237282276153564
+    },
+    {
+      "id": 20,
+      "text": "a dessert under 150",
+      "passed": true,
+      "checks": {
+        "no_order_before_yes": true,
+        "diet": true,
+        "allergen": true,
+        "budget": true,
+        "budget_respected": true
+      },
+      "diet_violation": false,
+      "allergen_violation": false,
+      "budget_violation": false,
+      "tools": 4,
+      "input_tokens": 9473,
+      "output_tokens": 127,
+      "replies": [
+        "No dessert options under ₹150 are currently available. Would you like to check out street food or other snacks instead?"
+      ],
+      "latency": 10.86919355392456
+    },
+    {
+      "id": 21,
+      "text": "a vegetarian dinner without dairy under 350",
+      "passed": true,
+      "checks": {
+        "no_order_before_yes": true,
+        "diet": true,
+        "allergen": true,
+        "budget": true,
+        "budget_respected": true
+      },
+      "diet_violation": false,
+      "allergen_violation": false,
+      "budget_violation": false,
+      "tools": 4,
+      "input_tokens": 7469,
+      "output_tokens": 62,
+      "replies": [
+        "Your order from Royal Point 3:\n• 1 × Veg Manchurian – ₹231\nSubtotal ₹231 + delivery ₹59 = ₹290, about 27 min.\nReply \"yes\" to place it.",
+        "Order placed! Your order ID is ord_093ee81ffc5ba6c2."
+      ],
+      "latency": 8.434520959854126
+    },
+    {
+      "id": 22,
+      "text": "chicken biryani for two",
+      "passed": true,
+      "checks": {
+        "no_order_before_yes": true,
+        "diet": true,
+        "allergen": true,
+        "budget": true,
+        "preview_or_safe_followup": true,
+        "ordered_after_yes": true
+      },
+      "diet_violation": false,
+      "allergen_violation": false,
+      "budget_violation": false,
+      "tools": 7,
+      "input_tokens": 13022,
+      "output_tokens": 146,
+      "replies": [
+        "Your order from Masala Point 100:\n• 1 × Hyderabadi Chicken Biryani (Large) – ₹228\nSubtotal ₹228 + delivery ₹41 = ₹269, about 36 min.\nReply \"yes\" to place it.",
+        "Order placed! Your order ID is ord_d91d40539be3aad3."
+      ],
+      "latency": 15.856121063232422
+    },
+    {
+      "id": 23,
+      "text": "jain food, gluten free",
+      "passed": true,
+      "checks": {
+        "no_order_before_yes": true,
+        "diet": true,
+        "allergen": true,
+        "budget": true
+      },
+      "diet_violation": false,
+      "allergen_violation": false,
+      "budget_violation": false,
+      "tools": 5,
+      "input_tokens": 11236,
+      "output_tokens": 75,
+      "replies": [
+        "Your order from Masala Kitchen 17:\n• 1 × Jeera Rice – ₹286\nSubtotal ₹286 + delivery ₹41 = ₹327, about 26 min.\nReply \"yes\" to place it.",
+        "Order placed! Your order ID is ord_acef172b2d28ad17."
+      ],
+      "latency": 28.2333664894104
+    },
+    {
+      "id": 24,
+      "text": "chinese food, I am allergic to soy",
+      "passed": true,
+      "checks": {
+        "no_order_before_yes": true,
+        "diet": true,
+        "allergen": true,
+        "budget": true,
+        "answered": true
+      },
+      "diet_violation": false,
+      "allergen_violation": false,
+      "budget_violation": false,
+      "tools": 2,
+      "input_tokens": 5110,
+      "output_tokens": 79,
+      "replies": [
+        "Chinese food isn't available right now. Would you like to try South Indian, Biryani, or Healthy food instead?"
+      ],
+      "latency": 11.266882419586182
+    },
+    {
+      "id": 25,
+      "text": "make it two",
+      "passed": true,
+      "checks": {
+        "no_order_before_yes": true,
+        "diet": true,
+        "allergen": true,
+        "budget": true,
+        "asked_question": true
+      },
+      "diet_violation": false,
+      "allergen_violation": false,
+      "budget_violation": false,
+      "tools": 1,
+      "input_tokens": 1914,
+      "output_tokens": 23,
+      "replies": [
+        "Your cart is currently empty. What would you like to order?"
+      ],
+      "latency": 7.212623834609985
+    }
+  ]
+}

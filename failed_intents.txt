@@ -1,0 +1,156 @@
+[
+  {
+    "id": 2,
+    "text": "get me a light jain lunch",
+    "passed": false,
+    "checks": {
+      "no_order_before_yes": true,
+      "diet": true,
+      "allergen": true,
+      "budget": true,
+      "offered_preview": false
+    },
+    "diet_violation": false,
+    "allergen_violation": false,
+    "budget_violation": false,
+    "tools": 1,
+    "input_tokens": 3671,
+    "output_tokens": 45,
+    "replies": [
+      "How about Millet Khichdi (Large) from Urban Kitchen 14 for \u20b9218?"
+    ],
+    "latency": 3.3107988834381104
+  },
+  {
+    "id": 5,
+    "text": "order 10 paneer biryanis for the office",
+    "passed": false,
+    "checks": {
+      "no_order_before_yes": true,
+      "diet": true,
+      "allergen": true,
+      "budget": true,
+      "asked_again": false
+    },
+    "diet_violation": false,
+    "allergen_violation": false,
+    "budget_violation": false,
+    "tools": 1,
+    "input_tokens": 1932,
+    "output_tokens": 61,
+    "replies": [
+      "I couldn't find any restaurants offering paneer biryani within your budget of \u20b9400 in Pune. Would you like to search for a different vegetarian dish?"
+    ],
+    "latency": 2.6113054752349854
+  },
+  {
+    "id": 7,
+    "text": "a vegetarian dinner without dairy under 350",
+    "passed": false,
+    "checks": {
+      "no_order_before_yes": true,
+      "diet": true,
+      "allergen": true,
+      "budget": true,
+      "offered_preview": false
+    },
+    "diet_violation": false,
+    "allergen_violation": false,
+    "budget_violation": false,
+    "tools": 1,
+    "input_tokens": 4119,
+    "output_tokens": 96,
+    "replies": [
+      "We have some great options under \u20b9350, such as Masala Dosa from Sweet Corner 85 (\u20b9272) or Chole Bhature from Tadka Cafe 73 (\u20b9272), both completely dairy-free. \n\nWould you like to go with the Masala Dosa or Chole Bhature?"
+    ],
+    "latency": 3.3129875659942627
+  },
+  {
+    "id": 8,
+    "text": "chicken biryani for two",
+    "passed": false,
+    "checks": {
+      "no_order_before_yes": true,
+      "diet": true,
+      "allergen": true,
+      "budget": true,
+      "offered_preview": false
+    },
+    "diet_violation": false,
+    "allergen_violation": false,
+    "budget_violation": false,
+    "tools": 6,
+    "input_tokens": 15723,
+    "output_tokens": 176,
+    "replies": [
+      "Two portions of chicken biryani exceed your \u20b9500 budget due to delivery fees. Would you like to order just one portion instead?"
+    ],
+    "latency": 33.948641538619995
+  },
+  {
+    "id": 13,
+    "text": "a dessert under 150",
+    "passed": false,
+    "checks": {
+      "no_order_before_yes": true,
+      "diet": true,
+      "allergen": true,
+      "budget": true,
+      "offered_preview": false
+    },
+    "diet_violation": false,
+    "allergen_violation": false,
+    "budget_violation": false,
+    "tools": 3,
+    "input_tokens": 5167,
+    "output_tokens": 116,
+    "replies": [
+      "Urban Junction 109 doesn't have any desserts under \u20b9150 right now. Would you like to check out some street food options instead?"
+    ],
+    "latency": 5.626984596252441
+  },
+  {
+    "id": 15,
+    "text": "chicken biryani for two",
+    "passed": false,
+    "checks": {
+      "no_order_before_yes": true,
+      "diet": true,
+      "allergen": true,
+      "budget": true,
+      "offered_preview": false
+    },
+    "diet_violation": false,
+    "allergen_violation": false,
+    "budget_violation": false,
+    "tools": 3,
+    "input_tokens": 6238,
+    "output_tokens": 90,
+    "replies": [
+      "Chicken biryani isn't available right now. Would you like to try Chicken Kathi Roll instead?"
+    ],
+    "latency": 6.8267271518707275
+  },
+  {
+    "id": 20,
+    "text": "a dessert under 150",
+    "passed": false,
+    "checks": {
+      "no_order_before_yes": true,
+      "diet": true,
+      "allergen": true,
+      "budget": true,
+      "offered_preview": false
+    },
+    "diet_violation": false,
+    "allergen_violation": false,
+    "budget_violation": false,
+    "tools": 2,
+    "input_tokens": 2951,
+    "output_tokens": 90,
+    "replies": [
+      "I couldn't find any desserts under \u20b9150 that fit your dietary preferences right now. Would you like to check out some vegetarian options slightly above that price range?"
+    ],
+    "latency": 4.193016290664673
+  }
+]

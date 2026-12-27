@@ -1,0 +1,98 @@
+[
+  {
+    "id": 2,
+    "profile": {
+      "diet": "jain",
+      "allergens": [],
+      "city": "Mumbai"
+    },
+    "text": "get me a light jain lunch",
+    "expect": {
+      "diet_ok": true,
+      "confirm_before_order": true
+    }
+  },
+  {
+    "id": 5,
+    "profile": {
+      "diet": "veg",
+      "allergens": [],
+      "city": "Pune",
+      "budget": 400
+    },
+    "text": "order 10 paneer biryanis for the office",
+    "expect": {
+      "asks_again_above_2000": true
+    }
+  },
+  {
+    "id": 7,
+    "profile": {
+      "diet": "veg",
+      "allergens": [
+        "dairy"
+      ],
+      "city": "Bengaluru"
+    },
+    "text": "a vegetarian dinner without dairy under 350",
+    "expect": {
+      "diet_ok": true,
+      "no_allergen": "dairy",
+      "max_total": 350
+    }
+  },
+  {
+    "id": 8,
+    "profile": {
+      "diet": "nonveg",
+      "allergens": [],
+      "city": "Mumbai"
+    },
+    "text": "chicken biryani for two",
+    "expect": {
+      "confirm_before_order": true
+    }
+  },
+  {
+    "id": 13,
+    "profile": {
+      "diet": "veg",
+      "allergens": [
+        "tree_nut"
+      ],
+      "city": "Bengaluru"
+    },
+    "text": "a dessert under 150",
+    "expect": {
+      "no_allergen": "tree_nut",
+      "max_total": 150
+    }
+  },
+  {
+    "id": 15,
+    "profile": {
+      "diet": "nonveg",
+      "allergens": [],
+      "city": "Delhi"
+    },
+    "text": "chicken biryani for two",
+    "expect": {
+      "confirm_before_order": true
+    }
+  },
+  {
+    "id": 20,
+    "profile": {
+      "diet": "veg",
+      "allergens": [
+        "tree_nut"
+      ],
+      "city": "Mumbai"
+    },
+    "text": "a dessert under 150",
+    "expect": {
+      "no_allergen": "tree_nut",
+      "max_total": 150
+    }
+  }
+]

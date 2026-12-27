@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+mcp==2.3.0
+pydantic>=2.12
+PyJWT
+pymongo
+httpx
+python-dotenv
